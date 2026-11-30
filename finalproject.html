@@ -1,398 +1,1007 @@
 
-@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&family=Quicksand:wght@400;500;600;700&display=swap');
 
-* {
-    margin: 0;
-    padding: 0;
-    box-sizing: border-box;
-}
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Behind the Screen ♡</title>
 
-html {
-    scroll-behavior: smooth;
-    scroll-padding-top: 100px;
-}
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&family=Quicksand:wght@400;500;600;700&display=swap" rel="stylesheet">
 
-body {
-    font-family: 'Poppins', sans-serif;
-    background: #fff8fc;
-    color: #55465e;
-    line-height: 1.8;
-}
+  <style>
 
-/* Navigation Bar */
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
 
-header {
-    background: #fff0f6;
-    padding: 20px 6%;
-    display: flex;
-    justify-content: space-between;
-    align-items: center;
-    flex-wrap: wrap;
-    gap: 15px;
-    position: sticky;
-    top: 0;
-    z-index: 100;
-    box-shadow: 0 4px 15px #e9cce344;
-}
+    html {
+      scroll-behavior: smooth;
+      scroll-padding-top: 120px;
+    }
 
-header h2 {
-    color: #b76e9c;
-    font-family: 'Quicksand', sans-serif;
-    font-size: 25px;
-}
+    body {
+      font-family: 'Poppins', sans-serif;
+      background: #fff8fc;
+      color: #55465e;
+      line-height: 1.8;
+    }
 
-header h2::before {
-    content: "♡ ";
-}
+    /* Navigation Bar */
 
-nav {
-    display: flex;
-    flex-wrap: wrap;
-    gap: 8px;
-}
+    header {
+      background: #fff0f6;
+      padding: 20px 6%;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 15px;
+      position: sticky;
+      top: 0;
+      z-index: 100;
+      box-shadow: 0 4px 15px #e9cce344;
+    }
 
-nav a {
-    text-decoration: none;
-    color: #86658e;
-    font-size: 14px;
-    font-weight: 600;
-    padding: 8px 16px;
-    border-radius: 25px;
-    transition: 0.3s;
-}
+    header h2 {
+      color: #a35b88;
+      font-family: 'Quicksand', sans-serif;
+      font-size: 26px;
+    }
 
-nav a:hover {
-    background: #eddaff;
-    color: #8053a0;
-}
+    nav {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+    }
 
-/* Homepage */
+    nav a {
+      text-decoration: none;
+      color: #86658e;
+      font-weight: 600;
+      font-size: 14px;
+      padding: 8px 16px;
+      border-radius: 25px;
+      transition: 0.3s;
+    }
 
-.hero {
-    background: linear-gradient(
+    nav a:hover {
+      background: #eddaff;
+      color: #8053a0;
+    }
+
+    /* Homepage */
+
+    .hero {
+      background: linear-gradient(
         135deg,
         #ffe0ed,
         #ecddff,
         #fff0df
-    );
-    min-height: 540px;
-    padding: 100px 20px;
-    text-align: center;
-    display: flex;
-    flex-direction: column;
-    justify-content: center;
-    align-items: center;
-}
-
-.hero::before {
-    content: "✧ ♡ ✧";
-    font-size: 36px;
-    color: #b780bc;
-    letter-spacing: 15px;
-    margin-bottom: 20px;
-}
-
-.hero h1 {
-    font-family: 'Quicksand', sans-serif;
-    font-size: clamp(36px, 6vw, 58px);
-    color: #785489;
-    line-height: 1.2;
-    max-width: 850px;
-    margin-bottom: 25px;
-}
-
-.hero p {
-    font-size: 17px;
-    max-width: 650px;
-    color: #826b8d;
-    margin-bottom: 30px;
-}
-
-.button {
-    display: inline-block;
-    background: #a56ab7;
-    color: white;
-    padding: 14px 30px;
-    border-radius: 40px;
-    text-decoration: none;
-    font-weight: 600;
-    box-shadow: 0 5px 15px #b88bc766;
-    transition: 0.3s;
-}
-
-.button:hover {
-    background: #9155a5;
-    transform: translateY(-4px);
-}
-
-.button::after {
-    content: " ♡";
-}
-
-/* General Sections */
-
-section {
-    padding: 75px 8%;
-    text-align: center;
-}
-
-section h2 {
-    font-family: 'Quicksand', sans-serif;
-    font-size: 34px;
-    color: #9765ac;
-    margin-bottom: 25px;
-}
-
-section h2::after {
-    content: " ✧";
-    color: #ce91b9;
-}
-
-section > p {
-    max-width: 800px;
-    margin: 15px auto;
-}
-
-#about {
-    background: #fffaf7;
-}
-
-#learn {
-    background: #faf2ff;
-}
-
-#quiz {
-    background: #fff1f6;
-}
-
-#safety {
-    background: #f8f3ff;
-}
-
-/* Educational Cards */
-
-.cards {
-    display: grid;
-    grid-template-columns: repeat(
-        auto-fit, minmax(220px, 1fr)
-    );
-    gap: 25px;
-    max-width: 1100px;
-    margin: 40px auto 0;
-}
-
-.card {
-    background: white;
-    border: 2px solid #f0e1f5;
-    border-radius: 25px;
-    padding: 35px 25px;
-    box-shadow: 0 8px 25px #aa7eb512;
-    transition: 0.3s;
-}
-
-.card:hover {
-    transform: translateY(-8px);
-    box-shadow: 0 12px 25px #aa7eb530;
-    border-color: #d9b8ed;
-}
-
-.card h3 {
-    font-family: 'Quicksand', sans-serif;
-    color: #a16aaf;
-    font-size: 23px;
-    margin-bottom: 15px;
-}
-
-.card p {
-    font-size: 15px;
-    color: #75667c;
-}
-
-.card::before {
-    display: block;
-    font-size: 40px;
-    margin-bottom: 15px;
-}
-
-/* Cute Card Icons */
-
-#learn .card:nth-child(1)::before {
-    content: "🤖";
-}
-
-#learn .card:nth-child(2)::before {
-    content: "🎭";
-}
-
-#learn .card:nth-child(3)::before {
-    content: "💌";
-}
-
-#safety .card:nth-child(1)::before {
-    content: "🔍";
-}
-
-#safety .card:nth-child(2)::before {
-    content: "🔐";
-}
-
-#safety .card:nth-child(3)::before {
-    content: "🚩";
-}
-
-/* Interactive Quiz */
-
-.quiz-box {
-    max-width: 700px;
-    margin: 35px auto;
-    padding: 35px;
-    background: white;
-    border: 2px solid #ead5f0;
-    border-radius: 30px;
-    box-shadow: 0 10px 30px #c494bb22;
-}
-
-#question {
-    font-size: 21px;
-    color: #8a5b9e;
-    margin-bottom: 25px;
-}
-
-#answers {
-    display: flex;
-    flex-direction: column;
-    gap: 12px;
-}
-
-#answers button {
-    background: #faf2ff;
-    border: 2px solid #e9d8f4;
-    border-radius: 15px;
-    padding: 14px 20px;
-    font-family: 'Poppins', sans-serif;
-    font-size: 15px;
-    color: #755b82;
-    cursor: pointer;
-    transition: 0.3s;
-}
-
-#answers button:hover:not(:disabled) {
-    background: #ecdafa;
-    transform: translateY(-2px);
-}
-
-#answers button:disabled {
-    cursor: default;
-}
-
-#answers button.correct {
-    background: #dff5e7;
-    border-color: #a0d5b4;
-    color: #38734e;
-}
-
-#answers button.wrong,
-#answers button.incorrect {
-    background: #ffe2e9;
-    border-color: #eca9b8;
-    color: #a74e68;
-}
-
-#feedback {
-    margin-top: 20px;
-    font-weight: 600;
-    color: #9465a7;
-}
-
-#next {
-    background: #a56ab7;
-    color: white;
-    border: none;
-    border-radius: 30px;
-    padding: 12px 25px;
-    margin-top: 20px;
-    font-family: 'Poppins', sans-serif;
-    font-weight: 600;
-    cursor: pointer;
-    transition: 0.3s;
-}
-
-#next:hover:not(:disabled) {
-    background: #8f53a1;
-    transform: translateY(-3px);
-}
-
-#next:disabled {
-    opacity: 0.5;
-    cursor: default;
-}
-
-#score {
-    margin-top: 20px;
-    font-weight: 600;
-    color: #b76e9c;
-}
-
-/* Footer */
-
-footer {
-    background: #eeddf5;
-    color: #86628f;
-    padding: 35px 20px;
-    text-align: center;
-}
-
-footer h3 {
-    font-family: 'Quicksand', sans-serif;
-    font-size: 24px;
-    margin-bottom: 10px;
-}
-
-footer h3::before {
-    content: "♡ ";
-}
-
-footer h3::after {
-    content: " ♡";
-}
-
-footer p {
-    font-size: 13px;
-}
-
-/* Mobile-Friendly Layout */
-
-@media (max-width: 600px) {
-    header {
-        flex-direction: column;
-        padding: 15px;
+      );
+      min-height: 550px;
+      padding: 100px 20px;
+      text-align: center;
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      align-items: center;
     }
 
-    nav {
-        justify-content: center;
+    .decoration {
+      font-size: 40px;
+      color: #b780bc;
+      letter-spacing: 12px;
+      margin-bottom: 20px;
+      animation: float 3s ease-in-out infinite;
     }
 
-    nav a {
-        font-size: 12px;
-        padding: 6px 10px;
+    @keyframes float {
+      0%, 100% {
+        transform: translateY(0);
+      }
+
+      50% {
+        transform: translateY(-10px);
+      }
     }
 
-    .hero {
-        min-height: 450px;
-        padding: 65px 20px;
+    .hero h1 {
+      font-family: 'Quicksand', sans-serif;
+      font-size: clamp(36px, 6vw, 60px);
+      color: #785489;
+      line-height: 1.2;
+      max-width: 850px;
+      margin-bottom: 25px;
     }
+
+    .hero p {
+      font-size: 17px;
+      max-width: 650px;
+      color: #755e80;
+      margin-bottom: 30px;
+    }
+
+    .tag {
+      background: #ffffff99;
+      color: #96649f;
+      border: 1px solid white;
+      padding: 7px 20px;
+      border-radius: 30px;
+      font-size: 13px;
+      margin-bottom: 20px;
+      font-weight: 600;
+    }
+
+    .button {
+      display: inline-block;
+      background: #9560a8;
+      color: white;
+      padding: 14px 30px;
+      border-radius: 40px;
+      text-decoration: none;
+      font-weight: 600;
+      box-shadow: 0 5px 15px #b88bc766;
+      transition: 0.3s;
+    }
+
+    .button:hover {
+      background: #804793;
+      transform: translateY(-4px);
+    }
+
+    /* General Sections */
 
     section {
-        padding: 50px 20px;
+      padding: 75px 8%;
+      text-align: center;
     }
 
     section h2 {
-        font-size: 28px;
+      font-family: 'Quicksand', sans-serif;
+      font-size: 34px;
+      color: #9560a8;
+      margin-bottom: 25px;
     }
 
-    .quiz-box {
-        padding: 25px 15px;
+    section > p {
+      max-width: 800px;
+      margin: 15px auto;
     }
-}
+
+    #about {
+      background: #fffaf7;
+    }
+
+    #learn {
+      background: #faf2ff;
+    }
+
+    #quiz {
+      background: #fff1f6;
+    }
+
+    #safety {
+      background: #f8f3ff;
+    }
+
+    .section-label {
+      color: #ad779f;
+      font-size: 12px;
+      font-weight: 600;
+      text-transform: uppercase;
+      letter-spacing: 3px;
+      margin-bottom: 10px;
+    }
+
+    /* About Section */
+
+    .about-box {
+      background: white;
+      max-width: 850px;
+      margin: 25px auto;
+      padding: 35px;
+      border-radius: 30px;
+      border: 2px solid #f4e2ec;
+      box-shadow: 0 8px 25px #aa7eb512;
+    }
+
+    .about-box p {
+      margin: 15px 0;
+    }
+
+    /* Educational Cards */
+
+    .cards {
+      display: grid;
+      grid-template-columns: repeat(
+        auto-fit, minmax(220px, 1fr)
+      );
+      gap: 25px;
+      max-width: 1100px;
+      margin: 40px auto 0;
+    }
+
+    .card {
+      background: white;
+      border: 2px solid #f0e1f5;
+      border-radius: 25px;
+      padding: 35px 25px;
+      box-shadow: 0 8px 25px #aa7eb512;
+      transition: 0.3s;
+    }
+
+    .card:hover {
+      transform: translateY(-8px);
+      box-shadow: 0 12px 25px #aa7eb530;
+      border-color: #d9b8ed;
+    }
+
+    .card-icon {
+      font-size: 40px;
+      width: 85px;
+      height: 85px;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      background: #fce8f3;
+      border-radius: 50%;
+      margin: 0 auto 20px;
+    }
+
+    .card:nth-child(2) .card-icon {
+      background: #eee0ff;
+    }
+
+    .card:nth-child(3) .card-icon {
+      background: #fff0df;
+    }
+
+    .card h3 {
+      font-family: 'Quicksand', sans-serif;
+      color: #9560a8;
+      font-size: 23px;
+      margin-bottom: 15px;
+    }
+
+    .card p {
+      font-size: 15px;
+      color: #75667c;
+    }
+
+    /* Interactive Quiz */
+
+    .quiz-box {
+      max-width: 700px;
+      margin: 35px auto;
+      padding: 35px;
+      background: white;
+      border: 2px solid #ead5f0;
+      border-radius: 30px;
+      box-shadow: 0 10px 30px #c494bb22;
+    }
+
+    #progress-text {
+      color: #a67aac;
+      font-size: 13px;
+      margin-bottom: 10px;
+    }
+
+    .progress-container {
+      width: 100%;
+      height: 10px;
+      border-radius: 20px;
+      background: #f3e4f6;
+      overflow: hidden;
+      margin-bottom: 25px;
+    }
+
+    #progress-bar {
+      height: 100%;
+      background: linear-gradient(
+        90deg, #e9a6c8, #b69ae1
+      );
+      border-radius: 20px;
+      transition: width 0.4s;
+    }
+
+    #question {
+      font-size: 21px;
+      color: #805391;
+      margin-bottom: 25px;
+    }
+
+    #answers {
+      display: flex;
+      flex-direction: column;
+      gap: 12px;
+    }
+
+    #answers button {
+      background: #faf2ff;
+      border: 2px solid #e9d8f4;
+      border-radius: 15px;
+      padding: 14px 20px;
+      font-family: 'Poppins', sans-serif;
+      font-size: 15px;
+      color: #755b82;
+      cursor: pointer;
+      transition: 0.3s;
+    }
+
+    #answers button:hover:not(:disabled) {
+      background: #ecdafa;
+      transform: translateY(-2px);
+    }
+
+    #answers button:disabled {
+      cursor: default;
+    }
+
+    #answers button.correct {
+      background: #dff5e7;
+      border-color: #a0d5b4;
+      color: #38734e;
+    }
+
+    #answers button.wrong {
+      background: #ffe2e9;
+      border-color: #eca9b8;
+      color: #a74e68;
+    }
+
+    #feedback {
+      margin-top: 20px;
+      font-weight: 600;
+      color: #9465a7;
+    }
+
+    #next {
+      background: #9560a8;
+      color: white;
+      border: none;
+      border-radius: 30px;
+      padding: 12px 25px;
+      margin-top: 20px;
+      font-family: 'Poppins', sans-serif;
+      font-weight: 600;
+      cursor: pointer;
+      transition: 0.3s;
+    }
+
+    #next:hover:not(:disabled) {
+      background: #804793;
+      transform: translateY(-3px);
+    }
+
+    #next:disabled {
+      opacity: 0.5;
+      cursor: default;
+    }
+
+    #score {
+      margin-top: 20px;
+      font-weight: 600;
+      color: #b76e9c;
+    }
+
+    /* Safety Reminder */
+
+    .reminder {
+      max-width: 850px;
+      margin: 40px auto 0;
+      padding: 25px;
+      border-radius: 25px;
+      background: #fce5ef;
+      border: 2px dashed #d9a2c1;
+      color: #8b5c7a;
+    }
+
+    .reminder h3 {
+      font-family: 'Quicksand', sans-serif;
+      font-size: 23px;
+      margin-bottom: 10px;
+    }
+
+    /* Footer */
+
+    footer {
+      background: linear-gradient(
+        135deg, #f9dce9, #eeddf5
+      );
+      color: #86628f;
+      padding: 40px 20px;
+      text-align: center;
+    }
+
+    footer h3 {
+      font-family: 'Quicksand', sans-serif;
+      font-size: 26px;
+      margin-bottom: 10px;
+    }
+
+    footer p {
+      font-size: 13px;
+      margin: 5px 0;
+    }
+
+    .footer-decoration {
+      font-size: 23px;
+      letter-spacing: 8px;
+      margin-top: 15px;
+    }
+
+    /* Mobile-Friendly Layout */
+
+    @media (max-width: 600px) {
+
+      header {
+        flex-direction: column;
+        padding: 15px;
+      }
+
+      nav {
+        justify-content: center;
+      }
+
+      nav a {
+        font-size: 12px;
+        padding: 6px 10px;
+      }
+
+      .hero {
+        min-height: 450px;
+        padding: 65px 20px;
+      }
+
+      section {
+        padding: 50px 20px;
+      }
+
+      section h2 {
+        font-size: 28px;
+      }
+
+      .quiz-box {
+        padding: 25px 15px;
+      }
+
+      .about-box {
+        padding: 25px;
+      }
+    }
+
+    @media (prefers-reduced-motion: reduce) {
+      html {
+        scroll-behavior: auto;
+      }
+
+      *, *::before, *::after {
+        animation: none !important;
+        transition: none !important;
+      }
+    }
+
+  </style>
+</head>
+
+<body>
+
+  <!-- Navigation Bar -->
+
+  <header>
+    <h2>♡ Behind the Screen</h2>
+
+    <nav>
+      <a href="#home">Home</a>
+      <a href="#about">About</a>
+      <a href="#learn">Learn</a>
+      <a href="#quiz">Quiz</a>
+      <a href="#safety">Safety</a>
+    </nav>
+  </header>
+
+  <!-- Homepage -->
+
+  <section id="home" class="hero">
+
+    <div class="decoration">✧ ♡ ✧</div>
+
+    <div class="tag">
+      A Human Artifact Project
+    </div>
+
+    <h1>Who Is Really Behind the Screen?</h1>
+
+    <p>
+      Understanding AI, catfishing, and online identity deception.
+      Learn how to recognize warning signs and protect yourself.
+    </p>
+
+    <a href="#about" class="button">
+      Explore the Project ♡
+    </a>
+
+  </section>
+
+  <!-- About Section -->
+
+  <section id="about">
+
+    <div class="section-label">01 · Our Purpose</div>
+
+    <h2>About This Project ✧</h2>
+
+    <div class="about-box">
+
+      <div class="card-icon">💻</div>
+
+      <p>
+        Technology has changed the way we communicate and form
+        relationships. However, artificial intelligence has also
+        made it easier to create fake identities and deceive people online.
+      </p>
+
+      <p>
+        This Human Artifact explores catfishing, AI-generated
+        identities, online manipulation, and digital safety.
+      </p>
+
+    </div>
+
+  </section>
+
+  <!-- Learning Section -->
+
+  <section id="learn">
+
+    <div class="section-label">02 · Digital Awareness</div>
+
+    <h2>What Should You Know? ✧</h2>
+
+    <p>
+      Understanding the online world is the first step
+      toward protecting yourself.
+    </p>
+
+    <div class="cards">
+
+      <div class="card">
+
+        <div class="card-icon">🤖</div>
+
+        <h3>Artificial Intelligence</h3>
+
+        <p>
+          AI can create realistic pictures, voices, and messages
+          that can be used to misrepresent someone's identity.
+        </p>
+
+      </div>
+
+      <div class="card">
+
+        <div class="card-icon">🎭</div>
+
+        <h3>Catfishing</h3>
+
+        <p>
+          Catfishing occurs when someone creates a false online
+          identity to deceive another person.
+        </p>
+
+      </div>
+
+      <div class="card">
+
+        <div class="card-icon">💌</div>
+
+        <h3>Online Manipulation</h3>
+
+        <p>
+          Some people use trust, emotions, and pressure to
+          manipulate others online.
+        </p>
+
+      </div>
+
+    </div>
+
+  </section>
+
+  <!-- Interactive Quiz -->
+
+  <section id="quiz">
+
+    <div class="section-label">03 · Interactive Activity</div>
+
+    <h2>Test Your Knowledge ✧</h2>
+
+    <p>Can you recognize suspicious online behavior?</p>
+
+    <div class="quiz-box">
+
+      <div id="progress-text"></div>
+
+      <div class="progress-container">
+        <div id="progress-bar"></div>
+      </div>
+
+      <div class="decoration">♡</div>
+
+      <h3 id="question">Loading question...</h3>
+
+      <div id="answers"></div>
+
+      <p id="feedback" aria-live="polite"></p>
+
+      <button id="next" onclick="nextQuestion()" disabled>
+        Next Question ♡
+      </button>
+
+      <p id="score"></p>
+
+    </div>
+
+  </section>
+
+  <!-- Safety Section -->
+
+  <section id="safety">
+
+    <div class="section-label">04 · Stay Safe Online</div>
+
+    <h2>How Can You Protect Yourself? ✧</h2>
+
+    <p>
+      Small precautions can make a big difference
+      in your online safety.
+    </p>
+
+    <div class="cards">
+
+      <div class="card">
+
+        <div class="card-icon">🔍</div>
+
+        <h3>Verify Identities</h3>
+
+        <p>
+          Do not automatically trust online profiles or pictures.
+        </p>
+
+      </div>
+
+      <div class="card">
+
+        <div class="card-icon">🔐</div>
+
+        <h3>Protect Information</h3>
+
+        <p>
+          Never share passwords, financial information,
+          or private details.
+        </p>
+
+      </div>
+
+      <div class="card">
+
+        <div class="card-icon">🚩</div>
+
+        <h3>Recognize Warning Signs</h3>
+
+        <p>
+          Be careful with suspicious requests,
+          pressure, and secrecy.
+        </p>
+
+      </div>
+
+    </div>
+
+    <div class="reminder">
+
+      <h3>♡ A Little Reminder ♡</h3>
+
+      <p>
+        You deserve to feel safe, respected, and comfortable
+        in every online interaction. Never feel pressured
+        to share information or trust someone before
+        you are ready.
+      </p>
+
+    </div>
+
+  </section>
+
+  <!-- Footer -->
+
+  <footer>
+
+    <h3>♡ Behind the Screen ♡</h3>
+
+    <p>
+      Human Artifact | Digital Awareness and Online Safety
+    </p>
+
+    <p>
+      Stay informed. Stay aware. Stay safe.
+    </p>
+
+    <div class="footer-decoration">✧ ♡ ✧</div>
+
+  </footer>
+
+  <!-- Quiz JavaScript -->
+
+  <script>
+
+    const questions = [
+
+      {
+        question: "What is catfishing?",
+        answers: [
+          "Creating a false online identity to deceive someone",
+          "Making new friends online",
+          "Posting pictures on social media",
+          "Using a private social media account"
+        ],
+        correct: 0,
+        explanation:
+          "Catfishing involves using a false identity to deceive another person."
+      },
+
+      {
+        question: "Which of these could be a warning sign of catfishing?",
+        answers: [
+          "Someone enjoys sharing music",
+          "Someone repeatedly refuses to video call",
+          "Someone has a favorite movie",
+          "Someone posts pictures of their pets"
+        ],
+        correct: 1,
+        explanation:
+          "Repeatedly avoiding video calls can be a warning sign, although it does not prove someone is catfishing."
+      },
+
+      {
+        question: "How can artificial intelligence contribute to online deception?",
+        answers: [
+          "AI automatically verifies every identity",
+          "AI prevents all online scams",
+          "AI can create realistic fake pictures and voices",
+          "AI makes fake profiles impossible"
+        ],
+        correct: 2,
+        explanation:
+          "AI can generate realistic images, voices, and messages that may be used to deceive people."
+      },
+
+      {
+        question: "What should you do if someone you met online asks you for money?",
+        answers: [
+          "Send the money immediately",
+          "Give them your banking information",
+          "Keep the request a secret",
+          "Avoid sending money and verify the situation independently"
+        ],
+        correct: 3,
+        explanation:
+          "Unexpected requests for money can be a warning sign of online manipulation or scams."
+      },
+
+      {
+        question: "What is the best way to protect yourself online?",
+        answers: [
+          "Verify identities and protect personal information",
+          "Trust everyone you meet online",
+          "Share your passwords with online friends",
+          "Ignore suspicious behavior"
+        ],
+        correct: 0,
+        explanation:
+          "Protecting personal information, verifying identities, and recognizing warning signs can help you stay safe."
+      }
+
+    ];
+
+    let currentQuestion = 0;
+    let score = 0;
+    let quizFinished = false;
+
+    const questionElement =
+      document.getElementById("question");
+
+    const answersElement =
+      document.getElementById("answers");
+
+    const feedbackElement =
+      document.getElementById("feedback");
+
+    const nextButton =
+      document.getElementById("next");
+
+    const scoreElement =
+      document.getElementById("score");
+
+    const progressBar =
+      document.getElementById("progress-bar");
+
+    const progressText =
+      document.getElementById("progress-text");
+
+
+    function showQuestion() {
+
+      const question = questions[currentQuestion];
+
+      questionElement.textContent = question.question;
+
+      answersElement.innerHTML = "";
+
+      feedbackElement.textContent = "";
+
+      nextButton.disabled = true;
+
+      nextButton.textContent =
+        currentQuestion === questions.length - 1
+        ? "See My Results ♡"
+        : "Next Question ♡";
+
+      progressText.textContent =
+        "Question " + (currentQuestion + 1) +
+        " of " + questions.length;
+
+      progressBar.style.width =
+        ((currentQuestion + 1) / questions.length * 100) + "%";
+
+      scoreElement.textContent =
+        "Score: " + score + " / " + questions.length;
+
+      question.answers.forEach((answer, index) => {
+
+        const button = document.createElement("button");
+
+        button.textContent = answer;
+
+        button.onclick = function() {
+          checkAnswer(index);
+        };
+
+        answersElement.appendChild(button);
+
+      });
+
+    }
+
+
+    function checkAnswer(selectedIndex) {
+
+      const question = questions[currentQuestion];
+
+      const buttons =
+        answersElement.querySelectorAll("button");
+
+      buttons.forEach((button, index) => {
+
+        button.disabled = true;
+
+        if (index === question.correct) {
+          button.classList.add("correct");
+        }
+
+        if (
+          index === selectedIndex &&
+          index !== question.correct
+        ) {
+          button.classList.add("wrong");
+        }
+
+      });
+
+      if (selectedIndex === question.correct) {
+
+        score++;
+
+        feedbackElement.textContent =
+          "♡ Correct! " + question.explanation;
+
+      } else {
+
+        feedbackElement.textContent =
+          "Not quite! " + question.explanation;
+
+      }
+
+      scoreElement.textContent =
+        "Score: " + score + " / " + questions.length;
+
+      nextButton.disabled = false;
+
+    }
+
+
+    function nextQuestion() {
+
+      if (quizFinished) {
+
+        currentQuestion = 0;
+        score = 0;
+        quizFinished = false;
+
+        showQuestion();
+
+        return;
+
+      }
+
+      if (nextButton.disabled) {
+        return;
+      }
+
+      currentQuestion++;
+
+      if (currentQuestion < questions.length) {
+
+        showQuestion();
+
+      } else {
+
+        showResults();
+
+      }
+
+    }
+
+
+    function showResults() {
+
+      quizFinished = true;
+
+      answersElement.innerHTML = "";
+
+      progressBar.style.width = "100%";
+
+      progressText.textContent = "Quiz Completed! ✧";
+
+      questionElement.textContent =
+        "You finished the quiz! ♡";
+
+      scoreElement.textContent =
+        "Your final score: " + score +
+        " / " + questions.length;
+
+      if (score === questions.length) {
+
+        feedbackElement.textContent =
+          "Amazing job! You demonstrated excellent knowledge of online safety. ✨";
+
+      } else if (score >= 3) {
+
+        feedbackElement.textContent =
+          "Great work! Keep learning about digital awareness and online safety. ♡";
+
+      } else {
+
+        feedbackElement.textContent =
+          "Keep learning! Understanding online safety takes practice. You can always try again. ♡";
+
+      }
+
+      nextButton.textContent = "Try Again ♡";
+
+      nextButton.disabled = false;
+
+    }
+
+    showQuestion();
+
+  </script>
+
+</body>
+</html>
 
 
