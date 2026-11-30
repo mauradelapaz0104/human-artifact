@@ -1,3 +1,4 @@
+
 <!DOCTYPE html>
 <html lang="en">
 <head>
@@ -14,8 +15,8 @@
     /* STYLING & COLOR SCHEME - NUDE / BEIGE AESTHETIC */
     body {
       font-family: 'Plus Jakarta Sans', sans-serif;
-      background-color: #f7f4ef; /* Soft warm cream background */
-      color: #3e3835; /* Dark neutral text */
+      background-color: #f7f4ef;
+      color: #3e3835;
       margin: 0;
       padding: 0;
       display: flex;
@@ -35,14 +36,14 @@
       border-radius: 20px;
       box-shadow: 0 10px 20px rgba(0,0,0,0.03);
       text-align: center;
-      border: 2px solid #e0d8cd; /* Warm nude border */
-      border-left: 8px solid #c2a68c; /* Soft sand accent line */
+      border: 2px solid #e0d8cd;
+      border-left: 8px solid #c2a68c;
       box-sizing: border-box;
     }
 
     h1 {
       font-family: 'Playfair Display', serif;
-      color: #7c5c43; /* Deep terracotta/warm taupe */
+      color: #7c5c43;
       font-size: 2.5rem;
       margin-top: 0;
       margin-bottom: 15px;
@@ -58,37 +59,96 @@
       color: #7c5c43;
     }
 
-    /* DIRECTORY BUTTON */
+    /* BUTTON CONTAINER */
+    .buttons {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      gap: 15px;
+      margin-top: 25px;
+    }
+
+    /* DIRECTORY BUTTONS */
     .btn {
       font-family: 'Plus Jakarta Sans', sans-serif;
       background-color: #c2a68c;
-      color: #ffffff;
+      color: #3e3025;
       padding: 14px 28px;
       font-size: 1rem;
       border-radius: 25px;
       text-decoration: none;
       font-weight: 600;
       display: inline-block;
-      margin-top: 15px;
+      width: 100%;
+      max-width: 320px;
+      box-sizing: border-box;
       transition: transform 0.2s, background-color 0.2s;
       box-shadow: 0 4px 10px rgba(0,0,0,0.05);
     }
 
     .btn:hover {
       background-color: #a87c5d;
+      color: #ffffff;
       transform: scale(1.03);
     }
+
+    /* FINAL PROJECT BUTTON */
+    .final-btn {
+      background-color: #7c5c43;
+      color: #ffffff;
+    }
+
+    .final-btn:hover {
+      background-color: #604331;
+    }
+
+    /* PROJECT DESCRIPTION */
+    .project-description {
+      font-size: 0.85rem;
+      color: #8b7563;
+      margin-top: 0;
+      margin-bottom: 0;
+    }
+
   </style>
 </head>
+
 <body>
 
   <div class="container">
+
     <h1>Welcome to My Space</h1>
-    <p>Hello! My name is <strong>Maura De la Paz</strong>.</p>
-    <p>This web page is now live. My digital <strong>human artifact</strong> project will be living here on this site.</p>
-    
-    <!-- BUTTON DIRECTING TO YOUR NEW INFOGRAPHIC PAGE -->
-    <a href="infographic.html" class="btn">✨ View My Infographic ✨</a>
+
+    <p>
+      Hello! My name is <strong>Maura De la Paz</strong>.
+    </p>
+
+    <p>
+      This web page is now live. My digital
+      <strong>human artifact</strong> project
+      will be living here on this site.
+    </p>
+
+    <div class="buttons">
+
+      <!-- INFOGRAPHIC BUTTON -->
+      <a href="infographic.html" class="btn">
+        View My Infographic &rarr;
+      </a>
+
+      <!-- FINAL PROJECT BUTTON -->
+      <a href="https://mauradelapaz0104.github.io/human-artifact/finalproject.html"
+         class="btn final-btn">
+        View My Final Project &rarr;
+      </a>
+
+      <p class="project-description">
+        Behind the Screen: AI, Catfishing,
+        and Online Identity Deception
+      </p>
+
+    </div>
+
   </div>
 
 </body>
