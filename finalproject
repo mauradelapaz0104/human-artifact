@@ -1,1 +1,119 @@
 
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Behind the Screen</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <header>
+    <h2>Behind the Screen</h2>
+    <nav>
+      <a href="#home">Home</a>
+      <a href="#about">About</a>
+      <a href="#learn">Learn</a>
+      <a href="#quiz">Quiz</a>
+      <a href="#safety">Safety</a>
+    </nav>
+  </header>
+
+  <section id="home" class="hero">
+    <h1>Who Is Really Behind the Screen?</h1>
+    <p>
+      Understanding AI, catfishing, and online identity deception.
+      Learn how to recognize warning signs and protect yourself.
+    </p>
+    <a href="#about" class="button">Explore the Project</a>
+  </section>
+
+  <section id="about">
+    <h2>About This Project</h2>
+    <p>
+      Technology has changed the way we communicate and form
+      relationships. However, artificial intelligence has also
+      made it easier to create fake identities and deceive people online.
+    </p>
+    <p>
+      This Human Artifact explores catfishing, AI-generated
+      identities, online manipulation, and digital safety.
+    </p>
+  </section>
+
+  <section id="learn">
+    <h2>What Should You Know?</h2>
+
+    <div class="cards">
+      <div class="card">
+        <h3>Artificial Intelligence</h3>
+        <p>
+          AI can create realistic pictures, voices, and messages
+          that can be used to misrepresent someone's identity.
+        </p>
+      </div>
+
+      <div class="card">
+        <h3>Catfishing</h3>
+        <p>
+          Catfishing occurs when someone creates a false online
+          identity to deceive another person.
+        </p>
+      </div>
+
+      <div class="card">
+        <h3>Online Manipulation</h3>
+        <p>
+          Some people use trust, emotions, and pressure to
+          manipulate others online.
+        </p>
+      </div>
+    </div>
+  </section>
+
+  <section id="quiz">
+    <h2>Test Your Knowledge</h2>
+    <p>Can you recognize suspicious online behavior?</p>
+
+    <div class="quiz-box">
+      <h3 id="question">Loading question...</h3>
+      <div id="answers"></div>
+      <p id="feedback"></p>
+      <button id="next" onclick="nextQuestion()">
+        Next Question
+      </button>
+      <p id="score"></p>
+    </div>
+  </section>
+
+  <section id="safety">
+    <h2>How Can You Protect Yourself?</h2>
+
+    <div class="cards">
+      <div class="card">
+        <h3>Verify Identities</h3>
+        <p>Do not automatically trust online profiles or pictures.</p>
+      </div>
+
+      <div class="card">
+        <h3>Protect Information</h3>
+        <p>Never share passwords, financial information, or private details.</p>
+      </div>
+
+      <div class="card">
+        <h3>Recognize Warning Signs</h3>
+        <p>Be careful with suspicious requests, pressure, and secrecy.</p>
+      </div>
+    </div>
+  </section>
+
+  <footer>
+    <h3>Behind the Screen</h3>
+    <p>Human Artifact | Digital Awareness and Online Safety</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
+
