@@ -1,4 +1,3 @@
-
 <!DOCTYPE html>
 <html lang="en">
 <head>
@@ -163,11 +162,11 @@
       margin: 15px auto;
     }
 
-    #about, #quiz {
+    #purpose, #quiz {
       background: #faf6ef;
     }
 
-    #learn, #safety {
+    #background, #safety {
       background: #eee5d7;
     }
 
@@ -233,6 +232,7 @@
       position: relative;
       width: 100%;
       min-height: 350px;
+      height: 100%;
       display: grid;
       transition: transform 0.7s ease;
       transform-style: preserve-3d;
@@ -598,6 +598,31 @@
 
     }
 
+
+    /* References */
+    #references {
+      background: #faf6ef;
+    }
+    .reference-list {
+      max-width: 850px;
+      margin: 30px auto 0;
+      padding: 32px;
+      background: #fffdf8;
+      border: 1px solid #e1d4c3;
+      border-radius: 20px;
+      text-align: left;
+      font-size: 14px;
+    }
+    .reference-list p {
+      padding-left: 1.5em;
+      text-indent: -1.5em;
+      margin-bottom: 20px;
+      overflow-wrap: anywhere;
+    }
+    .reference-list p:last-child { margin-bottom: 0; }
+    .reference-list a { color: #79563e; text-decoration: underline; }
+    footer .ai-credit { margin-top: 20px; color: #fffaf2; }
+
   </style>
 </head>
 
@@ -650,7 +675,7 @@
       Also, how to identify the signs of catfishing so it can be avoided.
     </p>
 
-    <a href="#about" class="button">
+    <a href="#purpose" class="button">
       Click to Explore &rarr;
     </a>
 
@@ -959,6 +984,7 @@
 
             <span class="card-description">
               It is crucial not to trust profiles or pictures seen online automatically without verifying that they are real. 
+            </span>
 
             <span class="flip-hint">
               Click to learn more &rarr;
@@ -1111,6 +1137,20 @@
 
   </section>
 
+  <!-- References -->
+  <section id="references">
+    <h2>References</h2>
+    <div class="section-line"></div>
+    <div class="reference-list">
+      <p>Australian Government. (2024, February 13). <em>Catfishing</em>. eSafety Commissioner. <a href="https://www.esafety.gov.au/young-people/catfishing" target="_blank" rel="noopener noreferrer">https://www.esafety.gov.au/young-people/catfishing</a></p>
+      <p>Budd, K. (2025, April 14). <em>Know the signs of catfishing when looking for love online</em>. AARP. <a href="https://www.aarp.org/money/scams-fraud/what-is-catfishing/" target="_blank" rel="noopener noreferrer">https://www.aarp.org/money/scams-fraud/what-is-catfishing/</a></p>
+      <p>Merriam-Webster. (2024). <em>Definition of DEEPFAKE</em>. Www.Merriam-Webster.Com. <a href="https://www.merriam-webster.com/dictionary/deepfake" target="_blank" rel="noopener noreferrer">https://www.merriam-webster.com/dictionary/deepfake</a></p>
+      <p>NHI Mgmt Group. (2026, October 29). <em>Reverse image search</em>. NHI Management Group. <a href="https://nhimg.org/glossary/reverse-image-search/" target="_blank" rel="noopener noreferrer">https://nhimg.org/glossary/reverse-image-search/</a></p>
+      <p><em>Romance scams</em>. (2020, March 25). Federal Bureau of Investigation. <a href="https://www.fbi.gov/how-we-can-help-you/common-frauds-and-scams/romance-scams" target="_blank" rel="noopener noreferrer">https://www.fbi.gov/how-we-can-help-you/common-frauds-and-scams/romance-scams</a></p>
+      <p>Stryker, C., &amp; Kavlakoglu, E. (2024, August 9). <em>What is artificial intelligence (AI)?</em> IBM. <a href="https://www.ibm.com/think/topics/artificial-intelligence" target="_blank" rel="noopener noreferrer">https://www.ibm.com/think/topics/artificial-intelligence</a></p>
+    </div>
+  </section>
+
   <!-- Footer -->
 
   <footer>
@@ -1126,6 +1166,8 @@
     <p>
       Stay informed so you can stay safe.
     </p>
+
+    <p class="ai-credit">This website was created with the help of AI.</p>
 
   </footer>
 
